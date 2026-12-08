@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="README-BANNER.svg" alt="smart_utility_toolkit — Building ideas into reality" width="100%" />
+
+</div>
+
+<div align="center">
+
 # Smart Utility Toolkit
 
 **A collection of practical JavaScript and Node.js utilities for learning core programming and backend concepts.**
