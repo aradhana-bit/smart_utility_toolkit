@@ -4,7 +4,7 @@
 
 **A collection of practical JavaScript and Node.js utilities for learning core programming and backend concepts.**
 
-<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+<img src="https://img.shields.io/badge/UTILITY%20TOOLKIT-0F766E?style=for-the-badge" alt="smart_utility_toolkit theme" />
 
 [Repository](https://github.com/aradhana-bit/smart_utility_toolkit) · [GitHub Profile](https://github.com/aradhana-bit)
 
