@@ -1,14 +1,14 @@
- <h1 align="center">Smart Utility Toolkit</h1>
+<div align="center">
 
-<p align="center">
-  A collection of practical JavaScript utilities built with Node.js to explore core programming concepts, file handling, command-line applications, and HTTP server development.
-</p>
+# Smart Utility Toolkit
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-Runtime-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
-</p>
+**A collection of practical JavaScript and Node.js utilities for learning core programming and backend concepts.**
+
+<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+
+[Repository](https://github.com/aradhana-bit/smart_utility_toolkit) · [GitHub Profile](https://github.com/aradhana-bit)
+
+</div>
 
 ---
 
